@@ -1,26 +1,6 @@
 (kesken)
 # Biblio_data_elements-taulun rakenne
 
-+------------------+-------------+------+-----+---------------------+-------------------------------+
-| Field            | Type        | Null | Key | Default             | Extra                         |
-+------------------+-------------+------+-----+---------------------+-------------------------------+
-| id               | int(12)     | NO   | PRI | NULL                | auto_increment                |
-| biblionumber     | int(11)     | NO   | UNI | NULL                |                               |
-| biblioitemnumber | int(11)     | YES  |     | NULL                |                               |
-| last_mod_time    | timestamp   | NO   | MUL | current_timestamp() | on update current_timestamp() |
-| deleted          | tinyint(1)  | YES  |     | NULL                |                               |
-| deleted_on       | timestamp   | YES  |     | NULL                |                               |
-| primary_language | varchar(3)  | YES  |     | NULL                |                               |
-| languages        | varchar(40) | YES  |     | NULL                |                               |
-| fiction          | tinyint(1)  | YES  |     | NULL                |                               |
-| cn_class         | varchar(10) | YES  |     | NULL                |                               |
-| musical          | tinyint(1)  | YES  |     | NULL                |                               |
-| celia            | tinyint(1)  | YES  |     | NULL                |                               |
-| publication_year | varchar(10) | YES  |     | NULL                |                               |
-| itemtype         | varchar(10) | YES  |     | NULL                |                               |
-| host_record      | int(11)     | YES  |     | NULL                |                               |
-+------------------+-------------+------+-----+---------------------+-------------------------------+
-
 * id
   * rivin id
 * biblionumber
