@@ -7,7 +7,7 @@
   * tietueen biblionumber
   * käytettävä raporteissa JOIN-liitoksissa
 * biblioitemnumber
-  * tietueen biblionumber
+  * tietueen biblioitemnumber
 * last_mod_time
   * milloin riviä on viimeksi muokattu
 * deleted
