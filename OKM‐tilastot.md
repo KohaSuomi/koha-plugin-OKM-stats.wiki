@@ -57,5 +57,7 @@
 
 # Virhetilanteita
 
-* Osakohteen emoa pystytä löytämään 
+* MARCOrgCode ja kadonnut emo
+  * Koha hakee tietueen emoa kahdella tapaa, ensin pelkällä 773$w-kentän arvolla, sitten lisäämällä organisaatio tunnuksen sulkeisiin sen eteen
+  * Jos Kohan asetus MARCOrgCode on tyhjä, hakuun lisätän pelkät sulkeet, jolloin Elasticsearchin haku epäonnistuu
   * Näkyy pluginin heittämänä Elastisearch-virheenä: `'Failed to parse query [(control-number:()9513532542*)]'`
