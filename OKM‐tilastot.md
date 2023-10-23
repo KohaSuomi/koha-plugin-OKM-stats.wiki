@@ -10,6 +10,7 @@
   * tietueen biblioitemnumber
 * last_mod_time
   * milloin riviä on viimeksi muokattu
+  * HUOM! päivittyy vain jos jokin rivin sarakkeista päivittyy!
 * deleted
   * onko tietue poistettu (0 jos ei, 1 jos on)
 * deleted_on
