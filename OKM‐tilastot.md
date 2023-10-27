@@ -1,49 +1,57 @@
 (kesken)
 # Biblio_data_elements-taulun rakenne
 
-* id
+* **id**, int(12) NOT NULL AUTO_INCREMENT, PRIMARY KEY
   * rivin id
-* biblionumber
+* **biblionumber**, int(11) NOT NULL, UNIQUE KEY
   * tietueen biblionumber
   * käytettävä raporteissa JOIN-liitoksissa
-* biblioitemnumber
+* **biblioitemnumber**, int(11) DEFAULT NULL
   * tietueen biblioitemnumber
-* last_mod_time
+* **last_mod_time**, timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
   * milloin riviä on viimeksi muokattu
   * HUOM! päivittyy vain jos jokin rivin sarakkeista päivittyy!
-* deleted
-  * onko tietue poistettu (0 jos ei, 1 jos on)
-* deleted_on
+* **deleted**, tinyint(1) DEFAULT NULL
+  * onko tietue poistettu 
+    * 0 jos ei, 1 jos on
+* **deleted_on**, timestamp NULL DEFAULT NULL
   * milloin tietue on poistettu (ei toimi tällä hetkellä, korjattava)
-* primary_language
+* **primary_language**, varchar(3) DEFAULT NULL
   * tietueen kieli
   * arvo asetetaan seuraavasti
     * jos tietueen 008-kentästä löytyy kielikoodi, käytetään ensisijaisesti tätä tietoa
     * muutoin käytetään 041$a-kenttää, jos tätäkään ei löydy, käytetään 041$d-kenttää
     * jos kielikoodia ei löydy, käytetään arvona "OTH"
-* languages
+* **languages**, varchar(40) DEFAULT NULL
     * kaikki 041-kentästä löytyvät arvot
     * kielikoodin edessä on tieto siitä, mistä alakentästä arvo on poimittu
-* fiction
-  * onko tietue kauno- vai tietoaineistoa
+* **fiction**, tinyint(1) DEFAULT NULL
+  * onko tietue kauno- vai tietoaineistoa 
+    * 0 jos ei, 1 jos on)
   * perustuu kentän 084$a-kenttään
   * **HUOM!** Kenttää _ei_ käytetä tilastoinnissa! 
-* cn_class
+* **cn_class**, varchar(10) DEFAULT NULL
   * perustuu tietueen 084$a-kenttään
   * kentän arvon tulee olla välillä 80-85
-* musical
+* **genres**, longtext DEFAULT NULL
+  * perustuu tietueen 084 9_ $a-kenttään
+* **musical**, tinyint(1) DEFAULT NULL
+  * onko tietue musiikkiaineistoa
+    * 0 jos ei, 1 jos on
   * perustuu tietueen 084$a-kenttään
   * kentän arvon tulee olla 78
-* celia
+* **celia**, tinyint(1) DEFAULT NULL
+  * onko tietue celia-aineistoa
+    * 0 jos ei, 1 jos on
   * perustuu tietueen 599$a-kenttään
   * kentän arvona tulee olla "Daisy"
-* publication_year
+* **publication_year**, varchar(10) DEFAULT NULL
   * tietueen julkaisuvuosi 
   * perustuu tietueen 008-kenttään
-* itemtype
+* **itemtype**, varchar(10) DEFAULT NULL
   * tietueen aineistolaji
   * perustuu tietueen 942$c-kenttään
-* host_record
+* **host_record**, int(11) DEFAULT NULL
   * jos tietue on osakohde, sarakkeeseen merkitään emon biblionumber
 
 
