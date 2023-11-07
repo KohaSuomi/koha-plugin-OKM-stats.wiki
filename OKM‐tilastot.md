@@ -31,6 +31,7 @@
 
 # Virhetilanteita
 
+HUOM! Seuraava ei enää päde, mutta voi olla hyvä ottaa huomioon muussa Kohan käytössä.
 * MARCOrgCode ja kadonnut emo
   * Koha hakee tietueen emoa kahdella tapaa, ensin pelkällä 773$w-kentän arvolla, sitten lisäämällä organisaatio tunnuksen sulkeisiin sen eteen
   * Jos Kohan asetus MARCOrgCode on tyhjä, hakuun lisätän pelkät sulkeet, jolloin Elasticsearchin haku epäonnistuu
