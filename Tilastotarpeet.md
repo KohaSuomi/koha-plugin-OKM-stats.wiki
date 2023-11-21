@@ -1,5 +1,7 @@
 ## Tilastotarpeet
 
+Syksyllä 2021 kokoontui kolme kertaa tilastoryhmä, joka keräsi yhteen kuntien ja kirjastojen tilastotarpeet ja loi niiden perusteella tarvelistan. Tilastoryhmään kuului: Anni Salonen, Tuomas Kunttu, Jarmo Tikka, Piia Semenoff, Pasi Rantanen, Päivi Knuutinen, Pirjo Sapman, Helmi Boren, Aki Pyykkö, Reetta Pihlaja, Ari Mäkiranta, Anneli Österman, Lari Strand, Emmi Takkinen
+
 ### Kuntien tarve
 
 Toimipistekohtaisia tietoja / kuntataso (kirjastoryhmän mukaan). 
