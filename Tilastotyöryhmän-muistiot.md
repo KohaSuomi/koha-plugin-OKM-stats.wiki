@@ -12,8 +12,6 @@ Käytiin läpi kuntien tarpeet vielä kertaalleen ja täydennettiin tarpeen muka
 Seuraavaksi kehittäjät Emmi ja Lari tutkivat, miten kuntien tarpeen kattava setti saadaan haettua. Toimisiko siinä parhaiten esim. liitännäinen (plugin). Anneli selvittää Arilta, mikä on projektin tavoiteaikataulu. Kunhan Emmi ja Lari ovat saaneet tehtyä esimerkkitoteutuksen, Anneli kutsuu työryhmän koolle ja tutkitaan yhdessä toteutusta ja vastaako se haluttua.
 
 
----
-
 ## Kokous 27.9.2021
 
 Aika: 27.9.2021 klo 9.15
@@ -25,7 +23,7 @@ Läsnä: Emmi Takkinen, Piia Semenoff, Päivi Knuutinen, Reetta Pihlaja, Tuomas 
 
 ### 2. Käydään läpi kerätyt tilastotoiveet
 
-"Tilastotarpeet":https://tiketti.koha-suomi.fi/projects/koha-suomen-dokumentaatio/wiki/Tilastotarpeet
+[Tilastotarpeet](https://github.com/KohaSuomi/koha-plugin-OKM-stats/wiki/Tilastotarpeet)
 
 Kävimme läpi kerätyt tarpeet ja poimimme sieltä listan siitä, mitä tilastoja kunnille ilmoitetaan sekä listan kirjaston tarpeista. Kunnille ilmoitettavista tilastoista tehdään yksi iso "könttä", jota voi tarkastella ruudulla tai ladata excel/csv-taulukkona itselle jatkokäsittelyyn esim. Excelissä tai PowerBI:ssä.
 
@@ -35,8 +33,6 @@ Ma 25.10.2021 klo 9.15.
 
 Seuraavaan kokoukseen mennessä kaikki kyselee vielä, onko kirjaston omia tarpeita sen lisäksi, mitä kunnille toimitetaan.
 
-
----
 
 ## Aloituskokous
 
@@ -61,7 +57,7 @@ Ryhmän tavoite on kerätä ja sopia tilastotarpeet.
 * Automaattien laina/palautustilastot, saako Kohasta esim. asiakastyypin mukaan?
 * Omatoimikirjautumisten määrä tunneittain? Laskettavissa ehkä lokeilta.
 
-* Kerätään "tilastotarpeet":https://tiketti.koha-suomi.fi/projects/koha-suomen-dokumentaatio/wiki/Tilastotarpeet wikiin. He joilla on Redminessä wikien muokkausoikeus, voivat laittaa tarpeet suoraan wikiin. Muut voivat laittaa koonnin Annelille, joka lisää ne wikiin.
+* Kerätään [Tilastotarpeet](https://github.com/KohaSuomi/koha-plugin-OKM-stats/wiki/Tilastotarpeet) wikiin. He joilla on Redminessä wikien muokkausoikeus, voivat laittaa tarpeet suoraan wikiin. Muut voivat laittaa koonnin Annelille, joka lisää ne wikiin.
 
 ### 5. Tiedonsiirto tilastojärjestelmiin
 
