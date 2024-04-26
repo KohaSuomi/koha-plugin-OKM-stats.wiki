@@ -1,5 +1,6 @@
-(kesken)
-# Biblio_data_elements-taulun rakenne
+# Taulun koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements rakenne
+
+HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 
 | **Sarake**       | **Sarakkeen tietotyyppi**                                                    | **Selite**                         | **Huomioitavaa**                        |
 | ---------------- | ---------------------------------------------------------------------------- | ------------------------------------- | --------------------------------------- |
