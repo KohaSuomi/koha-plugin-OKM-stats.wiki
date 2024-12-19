@@ -36,7 +36,7 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 * aineistoon ei lasketa mukaan niteitä; 
   * joilla on liitännäisen `notForLoanStatuses`-asetuksen mukainen notforloan_arvo
   * joiden tietueen aineistotyyppi on liitännäisen `excludedItemtypes`-asetuksen mukainen
-  * joissa `dateaccessioned`-sarakkeen arvo on suurempi kuin tilaston ottohetkellä määritetyn ylärajan päivämäärä
+  * joissa `dateaccessioned`-sarakkeen arvo on suurempi kuin tilaston ottohetkellä määritetyn päivämäärärajoituksen päättymispäivän mukainen
 * aineisto jaotellaan seuraaviin tilastoihin
   * kokonaismäärä
   * kieli
@@ -57,7 +57,7 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 ## Hankinnat
 * aineisto perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
 * aineisto lasketaan niteen kotikirjaston mukaan
-* aineistoon lasketaan mukaan vain niteet, joiden `dateaccessioned`-sarakkeen arvo on tilastojen ottohetkellä määritettyjen päivämäärien välillä
+* aineistoon lasketaan mukaan vain niteet, joiden `dateaccessioned`-sarakkeen arvo on tilastojen ottohetkellä määritetyn päivämäärärajoituksen sisällä
 * aineistoon ei lasketa niteitä; 
   * joilla on liitännäisen `notForLoanStatuses`-asetuksen mukainen notforloan_arvo
   * joiden tietueen aineistotyyppi on liitännäisen `excludedItemtypes`-asetuksen mukainen
@@ -79,7 +79,11 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 * kuluista lasketaan sekä kokonaismäärä sekä kirja-ainestojen kulut
 
 ## Lainaukset
-* aineisto perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
+* aineisto perustuu `pseudonymized_transactions`-taulusta löytyviin lainauksiin
+* aineistoon lasketaan lainat; 
+  * joiden `transaction_type`-sarakkeen tyyppi on joko `issue` tai `renew`
+  * joissa lainaajan asiakastyyppi löytyy liitännäisen `patronCategories`-asetuksesta
+  * joiden `datetime`-sarakkeen arvo on tilastojen ottohetkellä määritetyn päivämäärärajoituksen sisällä
 * aineisto jaotellaan seuraaviin tilastoihin
   * kokonaismäärä
   * kieli
@@ -96,6 +100,9 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 ## Celia-lainaajat
 * lainaustilastojen aineistosta löytyneiden Celia-aineistoja lainanneiden asiakkaiden määrä
 * perustuu lainatun aineiston `celia`-sarakkeen arvoon 
+
+## Aktiiviset asiakkaat
+* kaikki lainaustilastojen aineistosta löytyneet uniikit asiakkaat
 
 # Muuta huomioitavaa
 
