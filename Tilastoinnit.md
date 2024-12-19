@@ -21,10 +21,22 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 | itemtype         | varchar(10) DEFAULT NULL                                                     | tietueen aineistolaji                 | Perustuu tietueen 942$c-kenttään.|
 | host_record      | int(11) DEFAULT NULL                                                         | tietueen mahdollinen emo              | Jos tietue on osakohde, sarakkeeseen merkitään emon biblionumber.
 
-# Kokoelmat
+# Tilastoajot
+* tilastoajot ajetaan seuraavasti:  
+  * kerran kuussa kaikille kirjastoyksiköille
+  * kerran vuodessa kaikille kirjastoyksiköille
+  * kerran vuodessa OKM-tilastoryhmille
 
-* perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
-* lasketaan sekä koti- että sijaintikirjaston mukaan
+# Tarkempaa tietoa tilastojen ottamisesta ja laskemisesta
+
+## Kokoelmat
+
+* aineisto perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
+* aineisto lasketaan sekä koti- että sijaintikirjaston mukaan
+* aineistoon ei lasketa mukaan niteitä; 
+  * joilla on liitännäisen `notForLoanStatuses`-asetuksen mukainen notforloan_arvo
+  * joiden tietueen aineistotyyppi on liitännäisen `excludedItemtypes`-asetuksen mukainen
+  * joissa `dateaccessioned`-sarakkeen arvo on suurempi kuin tilaston ottohetkellä määritetyn ylärajan päivämäärä
 * aineisto jaotellaan seuraaviin tilastoihin
   * kokonaismäärä
   * kieli
@@ -37,12 +49,53 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
   * celia
   * muuaineisto
 * aikuisten ja lasten kirja-aineistojen jaottelu perustuu liitännäisen `adultShelvingLocations`- ja `juvenileShelvingLocations`-asetukseen
-* mukaan ei lasketa niteitä; 
+
+## Poistot
+* aineisto perustuu `deleteditems`-taulusta löytyviin niteisiin
+* aineistosta lasketaan vain poistojen kokonaismäärä
+
+## Hankinnat
+* aineisto perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
+* aineisto lasketaan niteen kotikirjaston mukaan
+* aineistoon lasketaan mukaan vain niteet, joiden `dateaccessioned`-sarakkeen arvo on tilastojen ottohetkellä määritettyjen päivämäärien välillä
+* aineistoon ei lasketa niteitä; 
   * joilla on liitännäisen `notForLoanStatuses`-asetuksen mukainen notforloan_arvo
   * joiden tietueen aineistotyyppi on liitännäisen `excludedItemtypes`-asetuksen mukainen
-  * joissa `dateaccessioned`-sarakkeen arvo on suurempi kuin tilaston ottohetkellä määritetyn ylärajan päivämäärä
+* aineisto jaotellaan seuraaviin tilastoihin
+  * kokonaismäärä
+  * kieli
+  * kaunokirjat, aikuiset ja lapset erikseen
+  * tietokirjat, aikuiset ja lapset erikseen
+  * musiikkiäänitteet
+  * nuotit ja partituurit
+  * muut äänitteet
+  * videotallenteet
+  * celia
+  * muuaineisto
+* aikuisten ja lasten kirja-aineistojen jaottelu perustuu liitännäisen `adultShelvingLocations`- ja `juvenileShelvingLocations`-asetukseen
 
+## Hankintakulut
+* perustuu hankitatilastoon mukaan laskettujen niteiden `price`-sarakkeen arvoon
+* kuluista lasketaan sekä kokonaismäärä sekä kirja-ainestojen kulut
 
+## Lainaukset
+* aineisto perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
+* aineisto jaotellaan seuraaviin tilastoihin
+  * kokonaismäärä
+  * kieli
+  * kaunokirjat, aikuiset ja lapset erikseen
+  * tietokirjat, aikuiset ja lapset erikseen
+  * musiikkiäänitteet
+  * nuotit ja partituurit
+  * muut äänitteet
+  * videotallenteet
+  * celia
+  * muuaineisto
+* aikuisten ja lasten kirja-aineistojen jaottelu perustuu liitännäisen `adultShelvingLocations`- ja `juvenileShelvingLocations`-asetukseen
+
+## Celia-lainaajat
+* lainaustilastojen aineistosta löytyneiden Celia-aineistoja lainanneiden asiakkaiden määrä
+* perustuu lainatun aineiston `celia`-sarakkeen arvoon 
 
 # Muuta huomioitavaa
 
