@@ -21,6 +21,29 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 | itemtype         | varchar(10) DEFAULT NULL                                                     | tietueen aineistolaji                 | Perustuu tietueen 942$c-kenttään.|
 | host_record      | int(11) DEFAULT NULL                                                         | tietueen mahdollinen emo              | Jos tietue on osakohde, sarakkeeseen merkitään emon biblionumber.
 
+# Kokoelmat
+
+* perustuu `items`-taulusta löytyviin niteisiin sekä `koha_plugin_fi_kohasuomi_okmstats_biblio_data_elements`-taulusta löytyvään tietue tason dataan
+* lasketaan sekä koti- että sijaintikirjaston mukaan
+* aineisto jaotellaan seuraaviin tilastoihin
+  * kokonaismäärä
+  * kieli
+  * kaunokirjat, aikuiset ja lapset erikseen
+  * tietokirjat, aikuiset ja lapset erikseen
+  * musiikkiäänitteet
+  * nuotit ja partituurit
+  * muut äänitteet
+  * videotallenteet
+  * celia
+  * muuaineisto
+* aikuisten ja lasten kirja-aineistojen jaottelu perustuu liitännäisen `adultShelvingLocations`- ja `juvenileShelvingLocations`-asetukseen
+* mukaan ei lasketa niteitä; 
+  * joilla on liitännäisen `notForLoanStatuses`-asetuksen mukainen notforloan_arvo
+  * joiden tietueen aineistotyyppi on liitännäisen `excludedItemtypes`-asetuksen mukainen
+  * joissa `dateaccessioned`-sarakkeen arvo on suurempi kuin tilaston ottohetkellä määritetyn ylärajan päivämäärä
+
+
+
 # Muuta huomioitavaa
 
 * Kauno/tieto jaottelu
