@@ -99,7 +99,9 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
 
 ## Celia-lainaajat
 * lainaustilastojen aineistosta löytyneiden Celia-aineistoja lainanneiden asiakkaiden määrä
-* perustuu lainatun aineiston `celia`-sarakkeen arvoon 
+* Celia-aineistoksi lasketaan seuraavat niteet:
+  * niteen tietueen 599$a-kentässä on luettava "Daisy"
+  * niteen aineistolajin tyypin on oltava liitännäisen asetuksissa "Recordings"
 
 ## Aktiiviset asiakkaat
 * kaikki lainaustilastojen aineistosta löytyneet uniikit asiakkaat
