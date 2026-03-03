@@ -97,6 +97,24 @@ HUOM! Raporteissa taulun nimestä voidaan käyttää lyhennettä bde.
   * muuaineisto
 * aikuisten ja lasten kirja-aineistojen jaottelu perustuu liitännäisen `adultShelvingLocations`- ja `juvenileShelvingLocations`-asetukseen
 
+## Kaukolainat
+* aineisto perustuu `pseudonymized_transactions`-taulusta löytyviin lainauksiin
+  * joiden `transaction_type`-sarakkeen tyyppi on `issue`
+  * joissa lainaajan asiakastyyppi löytyy liitännäisen `interlibraryCategory`-asetuksesta
+  * joiden `datetime`-sarakkeen arvo on tilastojen ottohetkellä määritetyn päivämäärärajoituksen sisällä
+* aineisto jaotellaan seuraaviin tilastoihin
+  * kokonaismäärä
+  * kieli
+  * kaunokirjat, aikuiset ja lapset erikseen
+  * tietokirjat, aikuiset ja lapset erikseen
+  * musiikkiäänitteet
+  * nuotit ja partituurit
+  * muut äänitteet
+  * videotallenteet
+  * celia
+  * muuaineisto
+* aikuisten ja lasten kirja-aineistojen jaottelu perustuu liitännäisen `adultShelvingLocations`- ja `juvenileShelvingLocations`-asetukseen
+
 ## Celia-lainaajat
 * lainaustilastojen aineistosta löytyneiden Celia-aineistoja lainanneiden asiakkaiden määrä
 * Celia-aineistoksi lasketaan seuraavat niteet:
